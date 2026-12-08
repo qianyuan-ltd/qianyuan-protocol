@@ -37,7 +37,7 @@ Two licences, split by content:
 - **Code** (`sdk/`, `examples/`, configs): Apache License 2.0 — see [`LICENSE`](LICENSE).
 - **Paper** (`paper/`): Creative Commons Attribution 4.0 International (CC BY 4.0).
 
-Copyright 深圳市演化智能科技有限公司 (Shenzhen Evolution Intelligence Technology Co., Ltd.).
+Copyright 演化智能科技 (Evolution Intelligence Technology Co., Ltd.).
 
 ## Connect a client
 
