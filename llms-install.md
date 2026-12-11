@@ -76,7 +76,7 @@ qy_capability  capability profile lookup (anonymous)
 | Server manifest | `https://qianyuan.ltd/server.json` |
 | 公共面一键验收脚本 | `https://qianyuan.ltd/checks/acceptance.sh` |
 | 安全联系 | `https://qianyuan.ltd/.well-known/security.txt` |
-| 许可 | Apache-2.0 · `https://github.com/alvinxiao2/qianyuan-protocol` |
+| 许可 | Apache-2.0 · `https://github.com/qianyuan-ltd/qianyuan-protocol` |
 
 ## 7 · Cost / 费用
 

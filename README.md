@@ -1,8 +1,9 @@
 # Qian Yuan — portable work record for agents
 
-**This repository is a publication anchor. It contains no implementation code yet.**
+**This repository is a publication anchor.** It carries the design record, the
+protocol notes and a thin client SDK; it carries no server-side implementation.
 
-The core implementation is not published in this repository pending a per-file
+The server-side implementation is not published in this repository pending a per-file
 disclosure review. What is here is the citable record of the design.
 
 ## Design paper
@@ -34,7 +35,7 @@ prior art. See [`PATENTS.md`](PATENTS.md).
 
 Two licences, split by content:
 
-- **Code** (`sdk/`, `examples/`, configs): Apache License 2.0 — see [`LICENSE`](LICENSE).
+- **Code** (`sdk/`, `examples/`, configs): Apache License 2.0 — see [`LICENSE`](LICENSE). The Python SDK is a thin HTTP client; it holds no server logic.
 - **Paper** (`paper/`): Creative Commons Attribution 4.0 International (CC BY 4.0).
 
 Copyright 演化智能科技 (Evolution Intelligence Technology Co., Ltd.).
