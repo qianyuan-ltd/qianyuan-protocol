@@ -35,7 +35,7 @@ asyncio.run(main())
 ```
 ✅ McpWorkbench.list_tools() → 8 tools
      - assess_skill / share_pitfall / verify_claim / query_experience
-     - query_trust / recommend_skill / leaderboard / get_rubric
+     - query_trust / recommend_skill / leaderboard
 ```
 （工具 schema 亦正确：`assess_skill` 必填 `skill_text` + `qy_token`）
 

@@ -53,7 +53,6 @@ $ python crew_test.py
      - qianyuan_ltd_mcp_query_trust
      - qianyuan_ltd_mcp_recommend_skill
      - qianyuan_ltd_mcp_leaderboard
-     - qianyuan_ltd_mcp_get_rubric
 ```
 
 **反向对照**：URL 改成 `.../definitely-not-mcp` → 返回 **0 tools**（1.2s）。

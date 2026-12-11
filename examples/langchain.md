@@ -44,7 +44,7 @@ from langchain_mcp_adapters.client import MultiServerMCPClient   # ✅ 正确
 ```
 transport='http' ✅ 8 tools, 3.6s
    assess_skill / share_pitfall / verify_claim / query_experience
-   query_trust / recommend_skill / leaderboard / get_rubric
+   query_trust / recommend_skill / leaderboard
 ```
 
 **反向对照**：URL 改成 `.../nope` → 抛 `ExceptionGroup`（连接失败）。
